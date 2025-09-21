@@ -32,7 +32,7 @@ def minimize_cost(cable_lengths: List[int]) -> Tuple[int, List[Tuple[int, int, i
         total += merged
         # record the operation in the plan
         plan.append((first_min, second_min, merged))
-        # push the merged cable back to the heap
+        # push the merged cable back to the heap 
         heapq.heappush(heap, merged)
 
     return total, plan

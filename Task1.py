@@ -29,7 +29,7 @@ def find_minimum(root: Node) -> int:
     '''
     Find the minimum value in a binary search tree.
         Arg:
-            root: Node - the root of the BST
+            root: Node - the root of the BST  
         Returns:
             int - the minimum value in the BST
     '''
