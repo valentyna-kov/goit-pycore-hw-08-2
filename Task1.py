@@ -11,7 +11,7 @@ def insert(root: Node, value: int) -> Node:
     insert value into the BST (duplicates go to the right)
         Arg:
             root: node - the root of the BST
-            value: int - the value to be inserted
+            value: int - the value to be inserted.
         Returns:
             node - the root of the modified BST 
     '''

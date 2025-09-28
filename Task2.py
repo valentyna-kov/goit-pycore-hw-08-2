@@ -13,7 +13,7 @@ def insert(root: Node, value: int) -> Node:
             root: node - the root of the BST
             value: int - the value to be inserted 
         Returns:
-            node - the root of the modified BST
+            node - the root of the modified BST.
     '''
     if root is None:
         return Node(value)

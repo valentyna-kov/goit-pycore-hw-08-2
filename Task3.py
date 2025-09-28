@@ -4,7 +4,7 @@ from typing import List, Tuple
 
 def minimize_cost(cable_lengths: List[int]) -> Tuple[int, List[Tuple[int, int, int]]]:
     """
-    Minimize the total cost of connecting cables and provide the plan
+    Minimize the total cost of connecting cables and provide the plan.
     Args:
         cable_lengths: list[int] - list of cable lengths
     Returns:
